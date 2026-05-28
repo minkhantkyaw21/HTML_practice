@@ -1,0 +1,327 @@
+/* ========================================================= */
+/* TESTER REQUIREMENT: TABLET (IPAD) MEDIA QUERY              */
+/* Base VW Width Calc Goal: 1280px                           */
+/* ========================================================= */
+@media only screen and (min-width: 768px) and (max-width: 1280px) {
+  .container {
+    max-width: 100%;
+    padding: 0 4vw; /* Screen ကျုံ့သွားရင် ဘေးအနားသတ်မလွတ်စေရန် */
+  }
+
+  /* Header scaling */
+  .header {
+    padding: 2.5vw 0;
+  }
+
+  /* Banner Section scaling */
+  .banner {
+    padding: 8vw 0;
+  }
+  .banner-left {
+    max-width: 48%;
+    margin-right: 4%;
+    margin-top: 0;
+  }
+  .banner-left h2 {
+    font-size: 4.5vw;
+    line-height: 1.3;
+    margin-bottom: 2vw;
+  }
+  .banner-left p {
+    font-size: 1.8vw;
+    line-height: 1.6;
+    margin-bottom: 4vw;
+  }
+  .banner-right {
+    max-width: 48%;
+  }
+
+  /* Feature Section scaling */
+  .feature {
+    padding: 8vw 0;
+  }
+  .feature-header {
+    font-size: 4vw;
+    margin-bottom: 6vw;
+  }
+  .feature-content {
+    justify-content: space-between;
+    padding: 0;
+  }
+  .feature-card {
+    max-width: 30%;
+    margin-right: 0 !important; /* Fixed overlap */
+  }
+
+  /* Management Section scaling */
+  .management {
+    padding: 6vw 0;
+  }
+  .management-image {
+    max-width: 48%;
+    margin-right: 4%;
+    margin-top: 0;
+  }
+  .management-image img {
+    width: 100%;
+  }
+  .management-content {
+    max-width: 48%;
+  }
+  .management-content h2 {
+    font-size: 4vw;
+    line-height: 1.3;
+  }
+
+  /* Team Section scaling */
+  .team {
+    padding: 8vw 0;
+  }
+  .team-sec {
+    grid-template-columns: 1fr 1fr;
+  }
+  .team-content {
+    max-width: 100%;
+    margin: 0 4vw 0 0;
+  }
+  .team-content h2 {
+    width: 100%;
+    font-size: 4vw;
+    line-height: 1.3;
+  }
+  .team-content p {
+    width: 100%;
+    font-size: 1.6vw;
+  }
+  .team-image {
+    width: 100%;
+    margin: 0;
+  }
+  .team-image img {
+    width: 100%;
+  }
+  .icon a {
+    margin-left: 4vw;
+  }
+
+  /* Work Done Section scaling */
+  .work-done {
+    padding: 8vw 0;
+  }
+  .work-done-sec h2 {
+    font-size: 4vw;
+  }
+  .work-done-sec p {
+    width: 100%;
+    font-size: 2.2vw;
+  }
+}
+
+/* ========================================================= */
+/* TESTER REQUIREMENT: SMARTPHONE MEDIA QUERY                 */
+/* Matches Layout Style of Home-SP.jpg (Width 640px base)    */
+/* ========================================================= */
+@media all and (max-width: 767.9px) {
+  .container {
+    max-width: 100%;
+    padding: 0 24px; /* Mobile Edge Standard Padding */
+  }
+
+  /* Header Section Stack */
+  .header {
+    flex-direction: column;
+    padding: 24px 0;
+    text-align: center;
+  }
+  .logo {
+    font-size: 36px;
+    margin-bottom: 16px;
+  }
+  .btn-link {
+    margin-left: 0;
+    padding: 12px 28px;
+    font-size: 16px;
+  }
+
+  /* Banner Section Mobile Stack */
+  .banner {
+    padding: 50px 0;
+  }
+  .banner-left {
+    float: none;
+    max-width: 100%;
+    margin: 0 0 40px 0;
+    text-align: center;
+  }
+  .banner-left h2 {
+    font-size: 32px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+  }
+  .banner-left p {
+    font-size: 16px;
+    line-height: 1.6;
+    padding-right: 0;
+    margin-bottom: 30px;
+  }
+  .banner-right {
+    float: none;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  /* Contact Form Vertical Stack */
+  .contact {
+    flex-direction: column;
+    max-width: 100%;
+  }
+  .contact input[type="email"] {
+    margin-right: 0;
+    margin-bottom: 16px; /* Horizontal gap turns into vertical margin */
+    width: 100%;
+    text-align: center;
+  }
+  .contact button {
+    max-width: 100%;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  /* Feature Section Vertical Cards Stack */
+  .feature {
+    padding: 60px 0;
+  }
+  .feature-header {
+    font-size: 28px;
+    margin-bottom: 40px;
+  }
+  .feature-content {
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+  }
+  .feature-card {
+    max-width: 100%;
+    width: 100%;
+    margin-right: 0 !important;
+    margin-top: 0 !important; /* Resetting the PC offsets */
+    margin-bottom: 30px; /* Vertical stacking spacing */
+  }
+  .feature-card:last-child {
+    margin-bottom: 0;
+  }
+  .feature-img {
+    padding: 30px 20px;
+    display: flex;
+    justify-content: center;
+  }
+  .feature-txt h3 {
+    font-size: 24px;
+    margin: 0 0 16px 0;
+  }
+
+  /* Management Section Stack & Visual Reordering (Home-SP Layout) */
+  .management {
+    padding: 50px 0;
+  }
+  .management-sec {
+    flex-direction: column;
+  }
+  .management-content {
+    max-width: 100%;
+    text-align: center;
+    order: 1; /* စာသားကို အပေါ်တင်ပေးပါတယ် */
+  }
+  .management-content h2 {
+    max-width: 100%;
+    font-size: 28px;
+    line-height: 1.3;
+  }
+  .management-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+  .management-image {
+    max-width: 100%;
+    margin: 40px 0 0 0;
+    order: 2; /* ပုံကို အောက်သို့ ပို့ပေးပါတယ် */
+    display: flex;
+    justify-content: center;
+  }
+  .management-image img {
+    width: 100%;
+  }
+
+  /* Team Section Stack (Grid to 1 column) */
+  .team {
+    padding: 60px 0;
+  }
+  .team-sec {
+    grid-template-columns: 1fr;
+  }
+  .team-content {
+    max-width: 100%;
+    margin: 0 0 40px 0;
+    text-align: center;
+  }
+  .team-content h2 {
+    width: 100%;
+    font-size: 28px;
+    line-height: 1.3;
+    margin-bottom: 20px;
+  }
+  .team-content p {
+    width: 100%;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+  .team-image {
+    width: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+  }
+  .team-image img {
+    width: 100%;
+  }
+  .icon {
+    display: flex;
+    justify-content: center;
+  }
+  .icon a {
+    margin: 0 12px; /* Center alignment spacing */
+  }
+
+  /* Work Done Section Stack */
+  .work-done {
+    padding: 60px 0;
+  }
+  .work-content {
+    margin-bottom: 40px;
+  }
+  .work-done-sec h2 {
+    font-size: 30px;
+  }
+  .work-done-sec p {
+    width: 100%;
+    font-size: 18px;
+    line-height: 1.5;
+  }
+
+  /* Footer Scaling */
+  footer {
+    font-size: 14px;
+    text-align: center;
+  }
+  .footer-sec {
+    flex-direction: column;
+  }
+  .footer-sec div {
+    margin-bottom: 8px;
+  }
+  .footer-sec div:last-child {
+    margin-bottom: 0;
+  }
+}
