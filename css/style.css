@@ -35,9 +35,11 @@
   padding: 0;
   box-sizing: border-box;
 }
+
 html {
   scroll-behavior: smooth;
 }
+
 a {
   text-decoration: none;
   cursor: pointer;
@@ -70,7 +72,7 @@ a {
 }
 
 .btn {
-  border-radius: 100px;
+  border-radius: 30px;
   text-align: center;
   border: none;
   background-color: var(--text-primary);
@@ -78,20 +80,22 @@ a {
   font-family: "Poppins-SemiBold";
   font-size: 23px;
   cursor: pointer;
-  white-space: nowrap;
 }
+
 /*------------------------------------*/
 header {
   width: 100%;
   box-shadow: 0 2px 3px -1px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-main);
 }
 
 .header {
   display: flex;
   justify-content: space-between;
-  flex-wrap: wrap;
   align-items: center;
-  padding: 33px 0;
+  padding: 33px 0 36px 0;
 }
 
 .logo {
@@ -108,8 +112,8 @@ header {
   border: 1px solid var(--text-primary);
   padding: 18px 35px;
   border-radius: 30px;
-  margin-left: 20px;
 }
+
 .header .btn-link:hover {
   background-color: var(--text-primary);
   color: var(--bg-main);
@@ -151,7 +155,6 @@ header {
 }
 
 .contact {
-  margin: 0 auto;
   max-width: 661px;
   display: flex;
 }
@@ -164,7 +167,7 @@ header {
   color: var(--bg-input);
   background-color: var(--bg-main);
   border: 1px solid var(--text-input);
-  border-radius: 100px;
+  border-radius: 30px;
   margin-right: 13px;
 }
 
@@ -217,9 +220,11 @@ input:focus {
   margin-right: 77px;
   background-color: var(--bg-card);
 }
+
 .feature-card:nth-child(2n) {
   margin-top: 88px;
 }
+
 .feature-card:nth-child(3n) {
   margin: 30px 0 0 0;
 }
@@ -233,8 +238,12 @@ input:focus {
   color: var(--bg-main);
 }
 
-.feature-img {
+.feature-image {
   padding: 44px 56px 52px 57px;
+}
+
+.feature-image img {
+  width: 100%;
 }
 
 .feature-txt {
@@ -261,17 +270,21 @@ input:focus {
 .management {
   padding: 87px 0 86px 0;
 }
+
 .management-sec {
   display: flex;
 }
+
 .management-image {
   margin: 78px 82px 0 0;
   max-width: 622px;
 }
+
 .management-content {
   max-width: 555px;
   padding-bottom: 25px;
 }
+
 .management-content h2 {
   max-width: 552px;
   font-family: "Poppins-Bold";
@@ -280,6 +293,7 @@ input:focus {
   padding-top: 10px;
   margin-bottom: 22px;
 }
+
 .management-content p {
   font-family: "Muli-Bold";
   font-size: 18px;
@@ -288,25 +302,30 @@ input:focus {
   padding: 0 2px;
   margin-bottom: 60px;
 }
+
 .management-content a {
   text-align: center;
   padding: 21px 48px;
 }
+
 /*-----------.management------------*/
 .team {
   padding: 100px 0;
   background-color: var(--bg-primary);
 }
+
 .team-sec {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   margin-top: 20px;
 }
+
 .team-content {
   max-width: 555px;
   margin: 30px 79px 40px 68px;
   text-align: right;
 }
+
 .team-content h2 {
   width: 553px;
   font-family: "Poppins-Bold";
@@ -314,6 +333,7 @@ input:focus {
   line-height: 60px;
   margin-bottom: 36px;
 }
+
 .team-content p {
   font-family: "Muli-bold";
   font-size: 18px;
@@ -322,50 +342,528 @@ input:focus {
   margin-bottom: 50px;
   width: 553px;
 }
+
 .team-image {
-  width: 575px;
+  max-width: 575px;
   margin: 16px 0 0 3px;
 }
+
 .icon a {
   margin-left: 64px;
 }
+
 /*-----------.team------------------*/
 .work-done {
-  padding: 110px 0 98px 0;
+  padding: 105px 0 98px 0;
 }
 
 .work-content {
   text-align: center;
-  margin-bottom: 78px;
+  margin-bottom: 80px;
 }
-.work-done-sec h2 {
+
+.work-content h2 {
   font-family: "Poppins-Bold";
   font-size: 50px;
-  margin-bottom: 22px;
+  line-height: 60px;
+  margin-bottom: 14px;
 }
-.work-done-sec p {
+
+.work-content p {
   width: 552px;
   margin: 0 auto;
   font-family: "Muli-Bold";
   font-size: 27px;
   line-height: 35px;
 }
+
+.work-done .contact {
+  max-width: 661px;
+  margin: 0 auto;
+}
+
 /*------------.work-done------------*/
 footer {
   background-color: var(--bg-secondary);
   padding: 20px;
   font-size: 18px;
-  color: var(--text-light);
+  color: var(--text-secondary);
 }
+
 .footer-sec {
   display: flex;
   justify-content: space-between;
 }
+
 /*------------.footer----------------*/
 @media only screen and (min-width: 768px) and (max-width: 1280px) {
-  
+  .container {
+    max-width: 100%;
+    margin: 0 1.56vw;
+  }
+
+  .btn {
+    font-size: 1.8vw;
+  }
+
+  .header {
+    padding: 2.58vw 0 2.81vw 0;
+  }
+
+  .logo {
+    font-size: 3.67vw;
+    letter-spacing: -0.22vw;
+  }
+
+  .btn-link {
+    font-size: 1.56vw;
+    padding: 1.41vw 2.73vw;
+    border-radius: 2.34vw;
+  }
+
+  .banner {
+    padding: 10.16vw 0;
+  }
+
+  .banner-left {
+    max-width: 48.83vw;
+    margin: 1.72vw 1.56vw 0 0;
+  }
+
+  .banner-left h2 {
+    font-size: 4.69vw;
+    line-height: 7.58vw;
+    margin-bottom: 2.58vw;
+  }
+
+  .banner-left p {
+    font-size: 1.56vw;
+    line-height: 2.73vw;
+    padding-right: 1.72vw;
+    margin-bottom: 6.09vw;
+  }
+
+  .contact {
+    max-width: 51.64vw;
+  }
+
+  .contact input[type="email"] {
+    flex: 1;
+    padding: 1.88vw 1.56vw;
+    font-size: 1.56vw;
+    border-radius: 2.34vw;
+    margin-right: 1.02vw;
+  }
+
+  input::placeholder,
+  input:focus {
+    font-size: 1.56vw;
+  }
+
+  .contact button {
+    padding: 1.56vw 4.45vw;
+    margin-right: 0;
+    max-width: 17.81vw;
+  }
+
+  .banner-right {
+    float: right;
+    max-width: 45vw;
+  }
+
+  .banner-right img {
+    width: 100%;
+  }
+
+  .feature {
+    padding: 8.59vw 0 6.64vw 0;
+  }
+
+  .feature-header {
+    font-size: 3.91vw;
+    margin-bottom: 7.81vw;
+  }
+
+  .feature-content {
+    padding: 1.09vw 1.56vw;
+  }
+
+  .feature-card {
+    max-width: 28.36vw;
+    border-radius: 0.78vw;
+    margin-right: 6.02vw;
+  }
+
+  .feature-card:nth-child(2n) {
+    margin-top: 6.88vw;
+  }
+
+  .feature-card:nth-child(3n) {
+    margin: 2.34vw 0 0 0;
+  }
+
+  .feature-image {
+    padding: 3.44vw 4.38vw 4.06vw 4.45vw;
+  }
+
+  .feature-image img {
+    width: 100%;
+  }
+
+  .feature-txt {
+    padding: 0 2.11vw 2.58vw 2.11vw;
+  }
+
+  .feature-txt h3 {
+    font-size: 2.34vw;
+    line-height: 3.13vw;
+    margin: 0 3.75vw 2.34vw;
+  }
+
+  .feature-txt p {
+    font-size: 1.25vw;
+    line-height: 2.03vw;
+  }
+
+  .management {
+    padding: 6.8vw 0 6.72vw 0;
+  }
+
+  .management-image {
+    margin: 6.09vw 2.34vw 0 0;
+    max-width: 48.59vw;
+  }
+
+  .management-image img {
+    width: 100%;
+  }
+
+  .management-content {
+    max-width: 43.36vw;
+    padding-bottom: 1.95vw;
+  }
+
+  .management-content h2 {
+    max-width: 43.13vw;
+    font-size: 3.91vw;
+    line-height: 4.69vw;
+    padding-top: 0.78vw;
+    margin-bottom: 1.72vw;
+  }
+
+  .management-content p {
+    font-size: 1.41vw;
+    line-height: 2.34vw;
+    padding: 0 0.16vw;
+    margin-bottom: 4.69vw;
+  }
+
+  .management-content a {
+    padding: 1.64vw 3.75vw;
+  }
+
+  .team {
+    padding: 7.81vw 0;
+  }
+
+  .team-sec {
+    margin-top: 1.56vw;
+  }
+
+  .team-content {
+    max-width: 43.36vw;
+    margin: 2.34vw 1.56vw 3.13vw 5.31vw;
+  }
+
+  .team-content h2 {
+    width: 43.2vw;
+    font-size: 3.91vw;
+    line-height: 4.69vw;
+    margin-bottom: 2.81vw;
+  }
+
+  .team-content p {
+    font-size: 1.41vw;
+    line-height: 2.34vw;
+    margin-bottom: 3.91vw;
+    width: 43.2vw;
+  }
+
+  .team-image img {
+    margin: 1.25vw 0 0 0.23vw;
+    max-width: 44.92vw;
+    width: 100%;
+  }
+
+  .icon a {
+    margin-left: 5vw;
+  }
+
+  .icon img {
+    max-width: 4.69vw;
+    width: 100%;
+  }
+
+  .work-done {
+    padding: 8.59vw 0 7.66vw 0;
+  }
+
+  .work-content {
+    margin-bottom: 6.09vw;
+  }
+
+  .work-content h2 {
+    font-size: 3.91vw;
+    line-height: 4.69vw;
+    margin-bottom: 1.72vw;
+  }
+
+  .work-content p {
+    width: 43.13vw;
+    font-size: 2.11vw;
+    line-height: 2.73vw;
+  }
+
+  .work-done .contact {
+    max-width: 51.64vw;
+  }
+
+  footer {
+    padding: 1.56vw;
+    font-size: 1.41vw;
+  }
 }
 
 /*-------------------------------------*/
 @media all and (max-width: 767.9px) {
+  .container {
+    max-width: 100%;
+    margin: 0 7.81vw;
+  }
+
+  .header {
+    padding: 3.13vw 0.47vw 3.44vw 0;
+  }
+
+  .header .logo {
+    font-size: 6.25vw;
+  }
+
+  .header .btn-link {
+    font-size: 2.81vw;
+    padding: 2.81vw 5.47vw;
+  }
+
+  .banner {
+    padding: 3.13vw 0 7.03vw 0;
+  }
+
+  .banner-left {
+    float: none;
+    max-width: 100%;
+    margin: 11.09vw 0 7.81vw 0;
+  }
+
+  .banner-left h2 {
+    font-size: 6.25vw;
+    line-height: 10.94vw;
+    margin-bottom: 2.81vw;
+  }
+
+  .banner-left p {
+    font-size: 2.5vw;
+    line-height: 4.69vw;
+    margin-bottom: 4.69vw;
+    padding: 0;
+  }
+
+  .banner-left .contact {
+    max-width: 63.28vw;
+  }
+
+  .contact input[type="email"],
+  .contact input::placeholder {
+    font-size: 2.19vw;
+    padding: 1.56vw;
+    margin-right: 1.25vw;
+  }
+
+  .contact .btn {
+    font-size: 2.5vw;
+    padding: 2.19vw 5.63vw;
+  }
+
+  .banner-right {
+    float: none;
+    max-width: 100%;
+    margin: 0vw 3.44vw;
+  }
+
+  .feature {
+    width: 100%;
+    padding: 7.03vw 0 3.44vw 0;
+  }
+
+  .feature .feature-header {
+    font-size: 5.94vw;
+    line-height: 9.38vw;
+    padding: 0 3.91vw;
+    margin-bottom: 4.38vw;
+  }
+
+  .feature .feature-content {
+    margin: 0 16.41vw;
+    padding: 0;
+    display: block;
+  }
+
+  .feature-content .feature-card {
+    max-width: 51.56vw;
+    margin: 0 0 4.69vw 0;
+  }
+
+  .feature-card .feature-image {
+    padding: 8.75vw 6.25vw 6.25vw 6.25vw;
+  }
+
+  .feature-content .feature-txt {
+    padding: 0vw 4.22vw 5.31vw 4.22vw;
+  }
+
+  .feature-txt h3 {
+    margin: 0 4.69vw 4.69vw;
+    font-size: 4.69vw;
+    line-height: 6.25vw;
+  }
+
+  .feature-txt p {
+    font-size: 2.5vw;
+    line-height: 4.06vw;
+  }
+
+  .management {
+    padding: 6.25vw 0 9.38vw 0;
+  }
+
+  .management-sec {
+    flex-direction: column-reverse;
+  }
+
+  .management-sec .management-image {
+    width: 100%;
+    margin: 12.34vw 0 0 0;
+  }
+
+  .management-image img {
+    max-width: 84.38vw;
+  }
+
+  .management-content {
+    max-width: 84.38vw;
+  }
+
+  .management-content h2 {
+    font-size: 5.94vw;
+    line-height: 9.38vw;
+    margin-bottom: 3.44vw;
+  }
+
+  .management-content p {
+    font-size: 2.5vw;
+    line-height: 4.69vw;
+    padding: 0;
+    margin-bottom: 8.91vw;
+  }
+
+  .management-content a {
+    font-size: 2.81vw;
+    letter-spacing: 0.11vw;
+    padding: 1.88vw 3.28vw;
+  }
+
+  .team {
+    padding: 11.25vw 0 7.03vw 0;
+  }
+
+  .team-sec {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .team-content {
+    max-width: 84.38vw;
+    margin: 0;
+  }
+
+  .team-content h2 {
+    max-width: 84.06vw;
+    font-size: 6.25vw;
+    line-height: 9.38vw;
+    margin-bottom: 2.81vw;
+  }
+
+  .team-content p {
+    font-size: 2.5vw;
+    line-height: 4.69vw;
+    max-width: 84.06vw;
+    margin-bottom: 5.31vw;
+  }
+
+  .icon a {
+    margin-left: 7.34vw;
+  }
+
+  .icon img {
+    max-width: 9.38vw;
+  }
+
+  .team-image {
+    max-width: 84.38vw;
+  }
+
+  .team-image img {
+    width: 98%;
+  }
+
+  .work-done {
+    padding: 7.813vw 0 9.69vw 0;
+  }
+
+  .work-content {
+    margin-bottom: 5.63vw;
+  }
+
+  .work-content h2 {
+    font-size: 6.25vw;
+    line-height: 9.38vw;
+    margin-bottom: 3.16vw;
+  }
+
+  .work-content p {
+    max-width: 100%;
+    font-size: 3.91vw;
+    line-height: 5.47vw;
+  }
+
+  .work-done .contact {
+    max-width: 63.28vw;
+    margin: 0 auto;
+  }
+
+  footer {
+    font-size: 2.19vw;
+    text-align: center;
+  }
+
+  .footer-sec {
+    flex-direction: column;
+  }
+
+  .footer-sec div {
+    margin-bottom: 1.25vw;
+  }
+
+  .footer-sec div:last-child {
+    margin-bottom: 0;
+  }
 }
